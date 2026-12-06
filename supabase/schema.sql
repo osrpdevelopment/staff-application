@@ -1,0 +1,11 @@
+create table public.recruiters (user_id uuid primary key references auth.users(id) on delete cascade);
+alter table public.recruiters enable row level security;
+create policy recruiter_self on public.recruiters for select to authenticated using (user_id=auth.uid());
+create table public.applications (id uuid primary key default gen_random_uuid(), created_at timestamptz default now(), answers jsonb not null, attachments text[] not null, status text not null default 'Pending' check(status in ('Pending','Under review','Accepted','Denied')), notes text default '', reviewed_by uuid references auth.users(id), notified boolean default false);
+alter table public.applications enable row level security;
+create policy recruiter_read on public.applications for select to authenticated using (exists(select 1 from public.recruiters where user_id=auth.uid()));
+create policy recruiter_update on public.applications for update to authenticated using (exists(select 1 from public.recruiters where user_id=auth.uid())) with check (exists(select 1 from public.recruiters where user_id=auth.uid()) and reviewed_by=auth.uid());
+revoke update on public.applications from authenticated;
+grant update(status,notes,reviewed_by) on public.applications to authenticated;
+insert into storage.buckets(id,name,public,file_size_limit,allowed_mime_types) values ('applications','applications',false,5242880,array['image/png','image/jpeg','image/webp']);
+create policy recruiter_images on storage.objects for select to authenticated using(bucket_id='applications' and exists(select 1 from public.recruiters where user_id=auth.uid()));

@@ -1,0 +1,64 @@
+{
+  "sections": [
+    [
+      "Member Information",
+      [
+        "Preferred name",
+        "Discord username",
+        "Discord user ID",
+        "Age",
+        "Time zone",
+        "In-game name",
+        "Weekly availability",
+        "Available days",
+        "Working microphone?"
+      ]
+    ],
+    [
+      "Experience & Knowledge",
+      [
+        "Why do you want to join OSRP staff?",
+        "Why should we select you?",
+        "Describe previous moderation experience.",
+        "What makes a successful staff member?",
+        "What does professionalism mean to you?",
+        "Explain RDM and VDM with examples.",
+        "Explain FailRP, metagaming, powergaming and NLR.",
+        "How would you remain unbiased?",
+        "How would you contribute during development?",
+        "Describe your strengths and weaknesses."
+      ]
+    ],
+    [
+      "Staff Scenarios",
+      [
+        "Two players dispute an RDM report without evidence. What do you do?",
+        "A senior staff member abuses permissions. How do you respond?",
+        "A friend breaks a rule and asks you to ignore it. What do you do?",
+        "A player becomes aggressive during a staff sit. How do you respond?",
+        "Several reports arrive simultaneously. How do you prioritize?",
+        "You are unsure of the appropriate punishment. What do you do?",
+        "Someone asks you to leak development information. How do you respond?",
+        "A staff member publicly disputes your decision. How do you resolve it?"
+      ]
+    ],
+    [
+      "Additional Details",
+      [
+        "Are you staffing another community? List positions if applicable.",
+        "Have you ever been removed from a staff team? Explain.",
+        "Have you received significant moderation punishments? Explain.",
+        "Any upcoming commitments affecting availability?",
+        "Anything else recruitment should know?"
+      ]
+    ]
+  ],
+  "rules": [
+    "We are still in development. New staff will experience the creation of Orange State RolePlay.",
+    "All successful applicants start as Trial Moderators.",
+    "Applicants MUST be 16 or older. No exceptions.",
+    "Application review may take 24–72 hours.",
+    "Do not use AI to complete your application. Applications may be screened using AI detection software. Confirmed AI use: INSTANT DENIAL.",
+    "Lying about anything, including age: INSTANT DENIAL."
+  ]
+}
